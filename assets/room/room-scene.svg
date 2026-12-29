@@ -1,0 +1,539 @@
+<svg class="room-svg room-scene-svg" viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="room-scene-title room-scene-desc">
+  <title id="room-scene-title">小茴的温馨像素小屋</title>
+  <desc id="room-scene-desc">一间低饱和暖棕色的像素房间，墙上有航行地图，房间里有书桌、放映角、档案书柜、沙发、信箱和小茴。</desc>
+  <defs>
+    <pattern id="wallpaper" width="36" height="36" patternUnits="userSpaceOnUse">
+      <rect width="36" height="36" fill="#fbeee2"/>
+      <rect x="4" y="4" width="3" height="3" fill="#f0dfce"/>
+      <rect x="22" y="17" width="3" height="3" fill="#f7e7d8"/>
+      <rect x="27" y="8" width="2" height="2" fill="#f0e1d4"/>
+      <rect x="13" y="27" width="2" height="2" fill="#f0e1d4"/>
+    </pattern>
+    <pattern id="wainscot" width="38" height="44" patternUnits="userSpaceOnUse">
+      <rect width="38" height="44" fill="#efd7c1"/>
+      <rect x="0" y="0" width="2" height="44" fill="#d5b89c"/>
+      <rect x="5" y="4" width="27" height="32" fill="none" stroke="#dfc2a7" stroke-width="2"/>
+      <rect x="10" y="9" width="17" height="2" fill="#f5e2cf"/>
+    </pattern>
+    <pattern id="floorPlanks" width="112" height="52" patternUnits="userSpaceOnUse">
+      <rect width="112" height="52" fill="#e6c7aa"/>
+      <rect x="0" y="0" width="112" height="4" fill="#d3b08f"/>
+      <rect x="0" y="49" width="112" height="3" fill="#d3b08f"/>
+      <rect x="52" y="4" width="3" height="45" fill="#d3b08f"/>
+      <rect x="14" y="16" width="18" height="3" fill="#d8b695"/>
+      <rect x="78" y="32" width="22" height="3" fill="#d8b695"/>
+      <rect x="23" y="38" width="12" height="2" fill="#efd0b2"/>
+    </pattern>
+    <pattern id="rugStripe" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#bdc7a8"/>
+      <rect width="10" height="32" fill="#c3b89d"/>
+      <rect x="14" y="4" width="4" height="4" fill="#e7d2b9"/>
+      <rect x="22" y="18" width="4" height="4" fill="#efc2b5"/>
+    </pattern>
+    <pattern id="shadowDither" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#765645"/>
+      <rect x="4" y="4" width="4" height="4" fill="#765645"/>
+    </pattern>
+    <pattern id="bookPattern" width="160" height="76" patternUnits="userSpaceOnUse">
+      <rect width="160" height="76" fill="#916c57"/>
+      <rect x="6" y="18" width="12" height="58" fill="#c59372"/>
+      <rect x="20" y="12" width="14" height="64" fill="#efc2b5"/>
+      <rect x="36" y="24" width="10" height="52" fill="#b7c4a4"/>
+      <rect x="48" y="14" width="16" height="62" fill="#e7c4a0"/>
+      <rect x="66" y="22" width="11" height="54" fill="#b88a6b"/>
+      <rect x="79" y="10" width="13" height="66" fill="#efd09c"/>
+      <rect x="94" y="20" width="16" height="56" fill="#d6a888"/>
+      <rect x="112" y="15" width="11" height="61" fill="#d8d2b0"/>
+      <rect x="125" y="24" width="15" height="52" fill="#e5a39a"/>
+      <rect x="142" y="17" width="12" height="59" fill="#f0d8b8"/>
+      <g fill="#916c57" opacity=".7">
+        <rect x="9" y="30" width="6" height="2"/><rect x="23" y="24" width="8" height="2"/><rect x="38" y="38" width="6" height="2"/>
+        <rect x="51" y="28" width="10" height="2"/><rect x="68" y="34" width="7" height="2"/><rect x="82" y="24" width="7" height="2"/>
+        <rect x="97" y="36" width="10" height="2"/><rect x="114" y="28" width="7" height="2"/><rect x="128" y="38" width="9" height="2"/><rect x="145" y="30" width="6" height="2"/>
+      </g>
+      <rect x="0" y="0" width="160" height="8" fill="#b88a6b"/>
+    </pattern>
+  </defs>
+
+  <!-- room shell -->
+  <rect x="0" y="0" width="1400" height="430" fill="url(#wallpaper)"/>
+  <rect x="0" y="430" width="1400" height="96" fill="url(#wainscot)"/>
+  <rect x="0" y="0" width="1400" height="18" fill="#efd1b4"/>
+  <rect x="0" y="18" width="1400" height="6" fill="#c59372"/>
+  <rect x="0" y="420" width="1400" height="14" fill="#b58f6f"/>
+  <rect x="0" y="434" width="1400" height="5" fill="#806149"/>
+  <rect x="0" y="526" width="1400" height="274" fill="url(#floorPlanks)"/>
+  <rect x="0" y="526" width="1400" height="7" fill="#765645"/>
+  <rect x="0" y="533" width="1400" height="5" fill="#b88a6b"/>
+
+  <!-- warm wall garlands and small decor -->
+  <g stroke="#b88a6b" stroke-width="4">
+    <path d="M416 76C548 118 680 110 794 78" fill="none"/>
+    <path d="M812 78C920 108 1028 108 1116 78" fill="none"/>
+  </g>
+  <g>
+    <rect x="452" y="83" width="18" height="25" fill="#efc2b5" stroke="#765645" stroke-width="3"/>
+    <rect x="505" y="92" width="18" height="25" fill="#b7c4a4" stroke="#765645" stroke-width="3"/>
+    <rect x="558" y="97" width="18" height="25" fill="#efd09c" stroke="#765645" stroke-width="3"/>
+    <rect x="611" y="96" width="18" height="25" fill="#e7c4a0" stroke="#765645" stroke-width="3"/>
+    <rect x="664" y="91" width="18" height="25" fill="#efc2b5" stroke="#765645" stroke-width="3"/>
+    <rect x="717" y="84" width="18" height="25" fill="#b7c4a4" stroke="#765645" stroke-width="3"/>
+    <rect x="866" y="86" width="18" height="25" fill="#efd09c" stroke="#765645" stroke-width="3"/>
+    <rect x="920" y="91" width="18" height="25" fill="#efc2b5" stroke="#765645" stroke-width="3"/>
+    <rect x="974" y="92" width="18" height="25" fill="#b7c4a4" stroke="#765645" stroke-width="3"/>
+    <rect x="1028" y="88" width="18" height="25" fill="#e7c4a0" stroke="#765645" stroke-width="3"/>
+  </g>
+  <g transform="translate(612 177)">
+    <rect x="0" y="0" width="92" height="70" fill="#765645"/>
+    <rect x="8" y="8" width="76" height="54" fill="#e7d2b9"/>
+    <rect x="18" y="50" width="56" height="6" fill="#bdc7a8"/>
+    <rect x="48" y="20" width="14" height="30" fill="#efc2b5"/>
+    <rect x="27" y="32" width="16" height="18" fill="#d6a683"/>
+    <rect x="20" y="18" width="10" height="10" fill="#efd09c"/>
+  </g>
+  <g transform="translate(1018 166)">
+    <rect x="0" y="0" width="72" height="72" fill="#765645"/>
+    <rect x="8" y="8" width="56" height="56" fill="#f0dcbf"/>
+    <rect x="17" y="20" width="36" height="7" fill="#c59372"/>
+    <rect x="17" y="34" width="26" height="5" fill="#b88a6b"/>
+    <rect x="17" y="45" width="32" height="5" fill="#b88a6b"/>
+  </g>
+  <g transform="translate(570 285)">
+    <rect x="0" y="0" width="88" height="34" fill="#b88a6b"/>
+    <rect x="6" y="7" width="12" height="20" fill="#efc2b5"/>
+    <rect x="21" y="4" width="11" height="23" fill="#e7c4a0"/>
+    <rect x="35" y="8" width="10" height="19" fill="#b7c4a4"/>
+    <rect x="48" y="3" width="14" height="24" fill="#efd09c"/>
+    <rect x="65" y="9" width="15" height="18" fill="#d6a683"/>
+  </g>
+
+  <!-- TRAVEL: wall map, shelf, suitcase and plant -->
+  <g class="room-zone zone-travel" data-zone="travel" role="button" tabindex="0" aria-label="打开航行图，查看旅行足迹">
+    <g class="zone-bob">
+      <rect x="78" y="88" width="324" height="226" fill="#c59372" opacity=".55"/>
+      <rect x="68" y="76" width="324" height="226" fill="#765645"/>
+      <rect x="76" y="84" width="308" height="210" fill="#b88a6b"/>
+      <rect x="86" y="94" width="288" height="190" fill="#f6e1c6"/>
+      <rect x="96" y="104" width="268" height="170" fill="none" stroke="#c5a887" stroke-width="3"/>
+      <g stroke="#d1b898" stroke-width="2" opacity=".8">
+        <path d="M96 138H364M96 172H364M96 206H364M96 240H364"/>
+        <path d="M130 104V274M164 104V274M198 104V274M232 104V274M266 104V274M300 104V274M334 104V274"/>
+      </g>
+      <g fill="#bdc7a8" stroke="#796654" stroke-width="3">
+        <path d="M112 132L162 122L184 138L177 164L158 174L150 195L136 185L130 164L112 153Z"/>
+        <path d="M192 112L220 108L227 126L205 136L188 127Z"/>
+        <path d="M164 198L185 188L200 208L192 237L178 274L164 252L156 225Z"/>
+        <path d="M246 142L276 132L292 144L287 162L265 169L247 160Z"/>
+        <path d="M257 178L290 167L310 184L303 214L282 260L262 238L253 207Z"/>
+        <path d="M292 131L334 118L374 128L362 151L333 162L300 153Z"/>
+        <path d="M318 178L334 170L344 183L330 194L319 188ZM348 180L365 174L372 188L355 196Z"/>
+        <path d="M326 225L354 214L382 226L372 250L345 258L325 244Z"/>
+        <path d="M380 252L388 247L390 259L382 263Z"/>
+      </g>
+      <text x="230" y="121" text-anchor="middle" fill="#916c57" font-family="monospace" font-size="11" font-weight="700" letter-spacing="2">STARLOG MAP</text>
+      <path d="M142 176C184 153 224 166 267 180C297 189 324 159 352 151C370 145 380 152 390 163" fill="none" stroke="#c59372" stroke-width="4" stroke-dasharray="7 6"/>
+      <g fill="#c59372" stroke="#765645" stroke-width="3">
+        <rect x="137" y="171" width="12" height="12"/><rect x="260" y="174" width="12" height="12"/><rect x="346" y="145" width="12" height="12"/><rect x="381" y="155" width="12" height="12"/><rect x="352" y="231" width="12" height="12"/>
+      </g>
+      <g transform="translate(388 264)">
+        <rect x="-18" y="-5" width="36" height="7" fill="#765645"/>
+        <rect x="-4" y="-20" width="8" height="36" fill="#765645"/>
+        <rect x="-5" y="-25" width="10" height="8" fill="#c59372"/>
+      </g>
+      <!-- shelf with camera, postcard and keepsakes -->
+      <rect x="78" y="336" width="316" height="15" fill="#765645"/>
+      <rect x="86" y="315" width="70" height="21" fill="#b88a6b" stroke="#765645" stroke-width="4"/>
+      <rect x="108" y="303" width="27" height="13" fill="#765645"/>
+      <circle cx="121" cy="326" r="10" fill="#e9b89a" stroke="#765645" stroke-width="4"/>
+      <circle cx="121" cy="326" r="3" fill="#765645"/>
+      <rect x="190" y="300" width="72" height="36" fill="#fff6eb" stroke="#765645" stroke-width="4"/>
+      <rect x="243" y="306" width="11" height="12" fill="#efc2b5" stroke="#765645" stroke-width="2"/>
+      <path d="M203 312H231M203 320H225M203 328H228" stroke="#c59372" stroke-width="3"/>
+      <rect x="286" y="314" width="48" height="22" fill="#b7c4a4" stroke="#765645" stroke-width="4"/>
+      <rect x="298" y="305" width="22" height="9" fill="#8fa786"/>
+      <rect x="330" y="302" width="48" height="34" fill="#efc2b5" stroke="#765645" stroke-width="4"/>
+      <rect x="340" y="311" width="28" height="5" fill="#b88a6b"/>
+      <!-- little suitcase and floor plant -->
+      <rect x="90" y="570" width="112" height="96" fill="#765645" opacity=".32"/>
+      <rect x="86" y="560" width="112" height="96" fill="#c59372" stroke="#765645" stroke-width="6"/>
+      <rect x="98" y="574" width="88" height="70" fill="#dcae8c" stroke="#765645" stroke-width="4"/>
+      <rect x="124" y="548" width="36" height="15" fill="none" stroke="#765645" stroke-width="6"/>
+      <rect x="130" y="582" width="10" height="56" fill="#916c57"/>
+      <rect x="164" y="582" width="10" height="56" fill="#916c57"/>
+      <rect x="142" y="600" width="20" height="14" fill="#f1c49f"/>
+      <path d="M96 568L188 648M188 568L96 648" stroke="#b88a6b" stroke-width="3" opacity=".5"/>
+      <rect x="252" y="612" width="68" height="64" fill="#c59372" stroke="#765645" stroke-width="6"/>
+      <rect x="246" y="598" width="80" height="18" fill="#8fa786" stroke="#765645" stroke-width="5"/>
+      <rect x="276" y="542" width="20" height="58" fill="#8fa786"/>
+      <rect x="251" y="558" width="25" height="22" fill="#b8cba9"/>
+      <rect x="300" y="551" width="28" height="28" fill="#b8cba9"/>
+      <rect x="264" y="526" width="28" height="28" fill="#9fba97"/>
+      <rect x="236" y="582" width="18" height="20" fill="#b8cba9"/>
+      <g fill="#f1d38d"><rect x="262" y="512" width="6" height="6"/><rect x="256" y="518" width="18" height="6"/><rect x="262" y="524" width="6" height="6"/></g>
+      <rect x="263" y="516" width="5" height="5" fill="#fff6eb"/>
+      <g fill="#e88f8c"><rect x="308" y="516" width="6" height="6"/><rect x="302" y="522" width="18" height="6"/><rect x="308" y="528" width="6" height="6"/></g>
+      <rect x="309" y="520" width="5" height="5" fill="#fff6eb"/>
+    </g>
+    <g transform="translate(68 28)"><g class="zone-tag">
+      <rect width="204" height="40" fill="#6a4a3b"/><text x="18" y="26" fill="#fff6eb" font-size="18" font-weight="700">航行图 · 旅行足迹</text>
+    </g></g>
+  </g>
+  <!-- ARCHIVE: tall wooden bookcase -->
+  <g class="room-zone zone-archive" data-zone="archive" role="button" tabindex="0" aria-label="打开全量档案柜，查看文娱片库">
+    <g class="zone-bob">
+      <rect x="1150" y="134" width="226" height="518" fill="#765645" opacity=".3"/>
+      <rect x="1136" y="112" width="230" height="528" fill="#765645"/>
+      <rect x="1146" y="122" width="210" height="508" fill="#c59372"/>
+      <rect x="1158" y="136" width="186" height="478" fill="#916c57"/>
+      <!-- five shelves of books and little keepsakes -->
+      <g>
+        <rect x="1160" y="144" width="182" height="72" fill="url(#bookPattern)"/>
+        <rect x="1160" y="224" width="182" height="72" fill="url(#bookPattern)"/>
+        <rect x="1160" y="304" width="182" height="72" fill="url(#bookPattern)"/>
+        <rect x="1160" y="384" width="182" height="72" fill="url(#bookPattern)"/>
+        <rect x="1160" y="464" width="182" height="72" fill="url(#bookPattern)"/>
+      </g>
+      <g fill="#b88a6b">
+        <rect x="1154" y="216" width="194" height="10"/>
+        <rect x="1154" y="296" width="194" height="10"/>
+        <rect x="1154" y="376" width="194" height="10"/>
+        <rect x="1154" y="456" width="194" height="10"/>
+        <rect x="1154" y="536" width="194" height="10"/>
+        <rect x="1154" y="610" width="194" height="12"/>
+      </g>
+      <rect x="1150" y="622" width="24" height="26" fill="#765645"/>
+      <rect x="1328" y="622" width="24" height="26" fill="#765645"/>
+      <!-- objects layered on shelves -->
+      <g transform="translate(1268 152)">
+        <rect x="0" y="34" width="60" height="24" fill="#efc2b5" stroke="#765645" stroke-width="4"/>
+        <rect x="8" y="16" width="44" height="20" fill="#e7d2b9" stroke="#765645" stroke-width="4"/>
+        <rect x="18" y="6" width="24" height="12" fill="#b7c4a4" stroke="#765645" stroke-width="4"/>
+      </g>
+      <g transform="translate(1176 232)">
+        <rect x="0" y="20" width="72" height="40" fill="#efd09c" stroke="#765645" stroke-width="4"/>
+        <rect x="8" y="8" width="56" height="14" fill="#efc2b5" stroke="#765645" stroke-width="4"/>
+        <rect x="36" y="34" width="34" height="26" fill="#e7c4a0" stroke="#765645" stroke-width="4"/>
+      </g>
+      <g transform="translate(1288 314)">
+        <rect x="-8" y="10" width="46" height="46" fill="#d6a683" stroke="#765645" stroke-width="5"/>
+        <rect x="4" y="0" width="20" height="14" fill="#8fa786" stroke="#765645" stroke-width="4"/>
+        <rect x="10" y="-14" width="8" height="24" fill="#8fa786"/>
+        <rect x="-4" y="-8" width="12" height="12" fill="#b8cba9"/>
+        <rect x="22" y="-6" width="14" height="12" fill="#b8cba9"/>
+      </g>
+      <g transform="translate(1174 398)">
+        <rect x="0" y="0" width="80" height="58" fill="#e7c4a0" stroke="#765645" stroke-width="5"/>
+        <rect x="10" y="10" width="60" height="12" fill="#b88a6b"/>
+        <rect x="10" y="30" width="42" height="6" fill="#c59372"/>
+        <rect x="58" y="28" width="12" height="20" fill="#efc2b5"/>
+      </g>
+      <g transform="translate(1264 474)">
+        <rect x="0" y="18" width="66" height="44" fill="#efc2b5" stroke="#765645" stroke-width="5"/>
+        <rect x="8" y="0" width="26" height="34" fill="#efd09c" stroke="#765645" stroke-width="4"/>
+        <rect x="38" y="10" width="22" height="24" fill="#b7c4a4" stroke="#765645" stroke-width="4"/>
+      </g>
+      <!-- trailing plant on top -->
+      <rect x="1296" y="86" width="48" height="34" fill="#d6a683" stroke="#765645" stroke-width="5"/>
+      <rect x="1306" y="52" width="12" height="40" fill="#7e967a"/>
+      <rect x="1290" y="66" width="18" height="17" fill="#b8cba9"/>
+      <rect x="1322" y="58" width="20" height="20" fill="#b8cba9"/>
+      <rect x="1310" y="40" width="16" height="20" fill="#8fa786"/>
+      <rect x="1282" y="102" width="8" height="36" fill="#7e967a"/>
+      <rect x="1286" y="128" width="18" height="9" fill="#b8cba9"/>
+    </g>
+    <g transform="translate(1128 56)"><g class="zone-tag">
+      <rect width="218" height="40" fill="#6a4a3b"/><text x="18" y="26" fill="#fff6eb" font-size="18" font-weight="700">档案柜 · 全量片库</text>
+    </g></g>
+  </g>
+
+  <!-- SCREENING: retro television on low wooden console -->
+  <g class="room-zone zone-screening" data-zone="screening" role="button" tabindex="0" aria-label="打开放映角，查看精选文娱">
+    <g class="zone-bob">
+      <rect x="852" y="444" width="218" height="152" fill="#765645" opacity=".28"/>
+      <!-- antenna -->
+      <path d="M902 314L858 252M960 314L1005 246" fill="none" stroke="#765645" stroke-width="9"/>
+      <rect x="850" y="244" width="16" height="16" fill="#765645"/>
+      <rect x="997" y="236" width="16" height="16" fill="#765645"/>
+      <!-- television body -->
+      <rect x="850" y="306" width="224" height="142" fill="#765645"/>
+      <rect x="862" y="318" width="200" height="118" fill="#b88a6b"/>
+      <rect x="874" y="330" width="140" height="94" fill="#8fa095"/>
+      <rect x="883" y="339" width="122" height="76" fill="#f5eddc"/>
+      <rect x="893" y="350" width="76" height="10" fill="#fff6eb"/>
+      <rect x="893" y="370" width="100" height="7" fill="#9da791"/>
+      <rect x="893" y="386" width="72" height="7" fill="#9da791"/>
+      <rect x="893" y="400" width="86" height="6" fill="#9da791"/>
+      <circle cx="1036" cy="350" r="13" fill="#f1c49f"/>
+      <rect x="1024" y="378" width="24" height="9" fill="#d9aa8a"/>
+      <rect x="1028" y="401" width="16" height="9" fill="#f1c49f"/>
+      <rect x="1010" y="425" width="50" height="7" fill="#96725d"/>
+      <rect x="886" y="412" width="62" height="5" fill="#fff6eb" opacity=".7"/>
+      <!-- low console -->
+      <rect x="834" y="448" width="252" height="140" fill="#765645"/>
+      <rect x="844" y="458" width="232" height="26" fill="#dea987"/>
+      <rect x="856" y="494" width="98" height="74" fill="#c59372" stroke="#765645" stroke-width="4"/>
+      <rect x="966" y="494" width="98" height="74" fill="#c59372" stroke="#765645" stroke-width="4"/>
+      <rect x="892" y="522" width="26" height="10" fill="#fff6eb"/>
+      <rect x="1002" y="522" width="26" height="10" fill="#fff6eb"/>
+      <!-- tapes and small radio -->
+      <rect x="854" y="426" width="42" height="22" fill="#b7c4a4" stroke="#765645" stroke-width="4"/>
+      <rect x="904" y="430" width="36" height="18" fill="#efc2b5" stroke="#765645" stroke-width="4"/>
+      <rect x="950" y="422" width="52" height="26" fill="#d6a683" stroke="#765645" stroke-width="4"/>
+      <circle cx="968" cy="435" r="6" fill="#765645"/>
+      <circle cx="990" cy="435" r="6" fill="#765645"/>
+      <rect x="1012" y="430" width="40" height="18" fill="#e7c4a0" stroke="#765645" stroke-width="4"/>
+      <rect x="838" y="588" width="22" height="24" fill="#765645"/>
+      <rect x="1058" y="588" width="22" height="24" fill="#765645"/>
+      <!-- little wall clock -->
+      <g transform="translate(1044 218)">
+        <rect x="0" y="0" width="48" height="48" fill="#765645"/>
+        <rect x="7" y="7" width="34" height="34" fill="#fff6eb"/>
+        <rect x="22" y="12" width="4" height="15" fill="#765645"/>
+        <rect x="24" y="23" width="12" height="4" fill="#765645"/>
+      </g>
+    </g>
+    <g transform="translate(838 180)"><g class="zone-tag">
+      <rect width="218" height="40" fill="#6a4a3b"/><text x="18" y="26" fill="#fff6eb" font-size="18" font-weight="700">放映角 · 精选文娱</text>
+    </g></g>
+  </g>
+  <!-- WORK: wooden desk, screen, lamp, chair, folders -->
+  <g class="room-zone zone-work" data-zone="work" role="button" tabindex="0" aria-label="打开工作间，查看经历与项目">
+    <g class="zone-bob">
+      <rect x="476" y="606" width="268" height="16" fill="#765645" opacity=".28"/>
+      <!-- chair behind desk -->
+      <rect x="606" y="488" width="76" height="72" fill="#8fa786"/>
+      <rect x="614" y="496" width="60" height="52" fill="#bdc7a8"/>
+      <rect x="598" y="558" width="92" height="12" fill="#765645"/>
+      <rect x="614" y="570" width="11" height="64" fill="#765645"/>
+      <rect x="660" y="570" width="11" height="64" fill="#765645"/>
+      <!-- desk -->
+      <rect x="462" y="446" width="272" height="20" fill="#765645"/>
+      <rect x="468" y="466" width="260" height="12" fill="#c59372"/>
+      <rect x="486" y="478" width="19" height="142" fill="#916c57"/>
+      <rect x="692" y="478" width="19" height="142" fill="#916c57"/>
+      <rect x="646" y="480" width="64" height="62" fill="#d6a683" stroke="#765645" stroke-width="4"/>
+      <rect x="654" y="490" width="48" height="8" fill="#fff6eb"/>
+      <rect x="654" y="506" width="48" height="8" fill="#fff6eb"/>
+      <rect x="666" y="524" width="24" height="6" fill="#765645"/>
+      <!-- computer -->
+      <rect x="510" y="326" width="126" height="88" fill="#765645"/>
+      <rect x="520" y="336" width="106" height="64" fill="#e6e6d4"/>
+      <rect x="530" y="348" width="52" height="8" fill="#c59372"/>
+      <rect x="530" y="364" width="82" height="6" fill="#92a48f"/>
+      <rect x="530" y="378" width="62" height="6" fill="#92a48f"/>
+      <rect x="560" y="414" width="28" height="9" fill="#765645"/>
+      <rect x="540" y="423" width="68" height="10" fill="#765645"/>
+      <!-- lamp -->
+      <rect x="681" y="350" width="10" height="96" fill="#765645"/>
+      <rect x="660" y="367" width="49" height="10" fill="#765645"/>
+      <rect x="649" y="377" width="38" height="26" fill="#d7b486"/>
+      <rect x="656" y="403" width="25" height="8" fill="#c59372"/>
+      <rect x="668" y="440" width="34" height="8" fill="#765645"/>
+      <!-- folders, books, mug, pen pot -->
+      <rect x="634" y="414" width="56" height="32" fill="#d6a683"/>
+      <rect x="641" y="406" width="52" height="32" fill="#ead8c2"/>
+      <rect x="648" y="398" width="46" height="32" fill="#b7c4a4"/>
+      <rect x="658" y="410" width="24" height="6" fill="#765645"/>
+      <rect x="474" y="422" width="34" height="24" fill="#efc2b5"/>
+      <rect x="480" y="414" width="34" height="24" fill="#d6cfb6"/>
+      <rect x="484" y="419" width="20" height="5" fill="#765645"/>
+      <rect x="742" y="416" width="22" height="30" fill="#efc2b5" stroke="#765645" stroke-width="4"/>
+      <rect x="747" y="423" width="12" height="4" fill="#b88a6b"/>
+      <rect x="747" y="431" width="3" height="3" fill="#6a4a3b"/><rect x="756" y="431" width="3" height="3" fill="#6a4a3b"/>
+      <rect x="745" y="437" width="4" height="2" fill="#e88f8c"/><rect x="757" y="437" width="4" height="2" fill="#e88f8c"/>
+      <rect x="749" y="407" width="4" height="7" fill="#fff6eb" opacity=".8"/><rect x="757" y="400" width="4" height="10" fill="#fff6eb" opacity=".65"/>
+      <!-- little notes pinned above desk -->
+      <g transform="translate(492 272)">
+        <rect x="0" y="0" width="44" height="40" fill="#efc2b5" stroke="#765645" stroke-width="4"/>
+        <rect x="8" y="10" width="26" height="4" fill="#b88a6b"/><rect x="8" y="20" width="20" height="4" fill="#b88a6b"/>
+        <rect x="14" y="-6" width="18" height="10" fill="#f1c49f"/>
+      </g>
+      <g transform="translate(548 282)">
+        <rect x="0" y="0" width="48" height="42" fill="#eed9bd" stroke="#765645" stroke-width="4"/>
+        <rect x="9" y="10" width="28" height="4" fill="#b88a6b"/><rect x="9" y="20" width="22" height="4" fill="#b88a6b"/><rect x="9" y="30" width="25" height="4" fill="#b88a6b"/>
+      </g>
+    </g>
+    <g transform="translate(462 208)"><g class="zone-tag">
+      <rect width="196" height="40" fill="#6a4a3b"/><text x="18" y="26" fill="#fff6eb" font-size="18" font-weight="700">工作间 · 经历与项目</text>
+    </g></g>
+  </g>
+
+  <!-- ABOUT: cozy sofa, rug and cushions -->
+  <g class="room-zone zone-about" data-zone="about" role="button" tabindex="0" aria-label="打开沙发角，了解关于我">
+    <g class="zone-bob">
+      <rect x="808" y="682" width="320" height="94" fill="url(#rugStripe)" stroke="#b88a6b" stroke-width="5"/>
+      <g fill="#efc2b5">
+        <rect x="808" y="682" width="10" height="94"/><rect x="1028" y="682" width="10" height="94"/><rect x="1118" y="682" width="10" height="94"/>
+      </g>
+      <g stroke="#b88a6b" stroke-width="3">
+        <path d="M818 776V792M830 776V792M842 776V792M854 776V792M866 776V792M878 776V792M890 776V792M902 776V792M914 776V792M926 776V792M938 776V792M950 776V792M962 776V792M974 776V792M986 776V792M998 776V792M1010 776V792M1022 776V792M1034 776V792"/>
+      </g>
+      <rect x="844" y="600" width="274" height="146" fill="#765645"/>
+      <rect x="854" y="610" width="254" height="82" fill="#bdc7a8"/>
+      <rect x="868" y="622" width="100" height="58" fill="#d6d0b0"/>
+      <rect x="980" y="622" width="106" height="58" fill="#efc2b5"/>
+      <rect x="850" y="692" width="262" height="62" fill="#dea987"/>
+      <rect x="860" y="704" width="100" height="42" fill="#f1c49f"/>
+      <rect x="974" y="704" width="114" height="42" fill="#f1c49f"/>
+      <rect x="830" y="700" width="26" height="86" fill="#765645"/>
+      <rect x="1102" y="700" width="26" height="86" fill="#765645"/>
+      <rect x="850" y="772" width="18" height="26" fill="#765645"/>
+      <rect x="1090" y="772" width="18" height="26" fill="#765645"/>
+      <!-- cushions and folded blanket -->
+      <rect x="872" y="655" width="46" height="34" fill="#de9a88" stroke="#765645" stroke-width="4"/>
+      <rect x="930" y="642" width="50" height="42" fill="#ead8c2" stroke="#765645" stroke-width="4"/>
+      <rect x="1020" y="610" width="66" height="72" fill="#efd09c" stroke="#765645" stroke-width="4"/>
+      <path d="M1028 622H1078M1028 634H1078M1028 646H1078M1028 658H1078" stroke="#c59372" stroke-width="3"/>
+      <!-- side plant -->
+      <rect x="1118" y="668" width="36" height="44" fill="#d6a683" stroke="#765645" stroke-width="5"/>
+      <rect x="1130" y="634" width="12" height="40" fill="#7e967a"/>
+      <rect x="1114" y="650" width="20" height="18" fill="#b8cba9"/>
+      <rect x="1138" y="642" width="22" height="22" fill="#b8cba9"/>
+      <g fill="#e88f8c"><rect x="1126" y="626" width="6" height="6"/><rect x="1121" y="631" width="16" height="6"/><rect x="1126" y="636" width="6" height="6"/></g>
+      <rect x="1127" y="630" width="4" height="4" fill="#fff6eb"/>
+      <!-- plush Siamese cat sitting on the sofa -->
+      <g transform="translate(1004 624)">
+        <!-- tail -->
+        <rect x="40" y="62" width="12" height="8" fill="#5d4034"/><rect x="50" y="52" width="8" height="18" fill="#5d4034"/><rect x="44" y="48" width="14" height="8" fill="#5d4034"/><rect x="46" y="54" width="8" height="12" fill="#8a604a"/>
+        <!-- body and paws -->
+        <rect x="8" y="48" width="38" height="38" fill="#6a4a3b"/><rect x="12" y="50" width="30" height="34" fill="#fff4e6"/><rect x="18" y="54" width="18" height="18" fill="#f4dfc9"/>
+        <rect x="7" y="78" width="15" height="11" fill="#5d4034"/><rect x="32" y="78" width="15" height="11" fill="#5d4034"/><rect x="10" y="80" width="8" height="6" fill="#8a604a"/><rect x="35" y="80" width="8" height="6" fill="#8a604a"/>
+        <!-- dark ears -->
+        <rect x="6" y="8" width="12" height="19" fill="#5d4034"/><rect x="10" y="12" width="5" height="10" fill="#8a604a"/><rect x="12" y="14" width="2" height="5" fill="#d59a91"/>
+        <rect x="37" y="8" width="12" height="19" fill="#5d4034"/><rect x="40" y="12" width="5" height="10" fill="#8a604a"/><rect x="42" y="14" width="2" height="5" fill="#d59a91"/>
+        <!-- head and face mask -->
+        <rect x="4" y="24" width="46" height="32" fill="#6a4a3b"/><rect x="8" y="28" width="37" height="24" fill="#fff4e6"/>
+        <rect x="12" y="31" width="29" height="14" fill="#8a604a"/><rect x="18" y="29" width="16" height="3" fill="#8a604a"/><rect x="17" y="43" width="18" height="5" fill="#8a604a"/>
+        <rect x="15" y="37" width="4" height="4" fill="#6fa8c6"/><rect x="33" y="37" width="4" height="4" fill="#6fa8c6"/>
+        <rect x="16" y="38" width="1" height="2" fill="#2f3d45"/><rect x="34" y="38" width="1" height="2" fill="#2f3d45"/>
+        <rect x="15" y="37" width="1" height="1" fill="#fffdf7"/><rect x="33" y="37" width="1" height="1" fill="#fffdf7"/>
+        <rect x="21" y="40" width="12" height="7" fill="#fff4e6"/><rect x="25" y="38" width="4" height="2" fill="#d98f87"/><rect x="23" y="42" width="2" height="2" fill="#6a4a3b"/><rect x="26" y="44" width="3" height="2" fill="#6a4a3b"/><rect x="30" y="42" width="2" height="2" fill="#6a4a3b"/>
+        <rect x="8" y="47" width="6" height="4" fill="#e9a9a0"/><rect x="39" y="47" width="6" height="4" fill="#e9a9a0"/>
+        <!-- tiny collar -->
+        <rect x="15" y="56" width="22" height="4" fill="#9db9a6"/><rect x="24" y="60" width="5" height="5" fill="#efd09c"/>
+      </g>
+    </g>
+    <g transform="translate(884 548)"><g class="zone-tag">
+      <rect width="176" height="40" fill="#6a4a3b"/><text x="18" y="26" fill="#fff6eb" font-size="18" font-weight="700">沙发角 · 关于我</text>
+    </g></g>
+  </g>
+
+  <!-- CONTACT: tiny wall mailbox with letters -->
+  <g class="room-zone zone-contact" data-zone="contact" role="button" tabindex="0" aria-label="打开信箱，联系与简历">
+    <g class="zone-bob">
+      <rect x="398" y="366" width="82" height="92" fill="#765645" opacity=".25"/>
+      <rect x="392" y="354" width="82" height="78" fill="#765645"/>
+      <rect x="400" y="362" width="66" height="62" fill="#d6a683"/>
+      <rect x="414" y="376" width="38" height="8" fill="#fff6eb"/>
+      <rect x="432" y="330" width="8" height="32" fill="#765645"/>
+      <rect x="440" y="328" width="24" height="14" fill="#efc2b5"/>
+      <rect x="392" y="432" width="10" height="28" fill="#765645"/>
+      <rect x="464" y="432" width="10" height="28" fill="#765645"/>
+      <rect x="392" y="456" width="82" height="8" fill="#765645"/>
+      <g transform="translate(456 400) rotate(-8)">
+        <rect x="0" y="0" width="46" height="30" fill="#fff6eb" stroke="#765645" stroke-width="4"/>
+        <path d="M4 4L23 18L42 4" fill="none" stroke="#c59372" stroke-width="3"/>
+      </g>
+    </g>
+    <g transform="translate(382 286)"><g class="zone-tag">
+      <rect width="182" height="40" fill="#6a4a3b"/><text x="18" y="26" fill="#fff6eb" font-size="18" font-weight="700">信箱 · 联系与简历</text>
+    </g></g>
+  </g>
+
+  <!-- XIAOHUI: cute Siamese cat -->
+  <g class="room-cat" data-zone="cat" role="button" tabindex="0" aria-label="和暹罗猫小茴打招呼">
+    <!-- cute pet bed -->
+    <g class="cat-bed" transform="translate(618 738)">
+      <rect x="5" y="4" width="180" height="34" fill="#6a4a3b"/>
+      <rect x="12" y="0" width="166" height="38" fill="#efc2b5"/>
+      <rect x="25" y="-8" width="140" height="14" fill="#6a4a3b"/>
+      <rect x="31" y="-3" width="128" height="12" fill="#f6e1c6"/>
+      <rect x="14" y="31" width="162" height="10" fill="#e6a9a0"/>
+      <rect x="38" y="8" width="114" height="5" fill="#f8ded2"/>
+      <rect x="38" y="20" width="114" height="5" fill="#f8ded2"/>
+    </g>
+    <rect x="650" y="770" width="144" height="12" fill="#b99679" opacity=".35"/>
+    <g class="cat-walker" transform="translate(642 610) scale(4.6)">
+      <g class="cat-sprite">
+        <g class="cat-tail">
+          <rect x="21" y="20" width="2" height="8" fill="#5d4034"/>
+          <rect x="23" y="22" width="4" height="2" fill="#5d4034"/>
+          <rect x="27" y="18" width="2" height="6" fill="#5d4034"/>
+          <rect x="25" y="16" width="4" height="2" fill="#5d4034"/>
+          <rect x="22" y="21" width="1" height="6" fill="#8a604a"/>
+          <rect x="24" y="23" width="3" height="1" fill="#8a604a"/>
+          <rect x="27" y="19" width="1" height="4" fill="#8a604a"/>
+          <rect x="26" y="17" width="2" height="1" fill="#8a604a"/>
+        </g>
+        <!-- cream body, dark point paws -->
+        <rect x="6" y="18" width="17" height="10" fill="#6a4a3b"/>
+        <rect x="7" y="17" width="15" height="11" fill="#fff4e6"/>
+        <rect x="9" y="19" width="11" height="8" fill="#f4dfc9"/>
+        <rect x="10" y="22" width="8" height="5" fill="#fffaf2"/>
+        <rect x="8" y="26" width="5" height="4" fill="#5d4034"/>
+        <rect x="9" y="26" width="3" height="3" fill="#8a604a"/>
+        <rect x="17" y="26" width="5" height="4" fill="#5d4034"/>
+        <rect x="18" y="26" width="3" height="3" fill="#8a604a"/>
+        <!-- dark Siamese ears -->
+        <rect x="2" y="5" width="6" height="7" fill="#5d4034"/>
+        <rect x="3" y="6" width="4" height="5" fill="#8a604a"/>
+        <rect x="4" y="7" width="2" height="3" fill="#d59a91"/>
+        <rect x="18" y="5" width="6" height="7" fill="#5d4034"/>
+        <rect x="19" y="6" width="4" height="5" fill="#8a604a"/>
+        <rect x="20" y="7" width="2" height="3" fill="#d59a91"/>
+        <!-- cream head with dark face mask -->
+        <rect x="2" y="9" width="22" height="12" fill="#6a4a3b"/>
+        <rect x="3" y="10" width="20" height="10" fill="#fff4e6"/>
+        <rect x="8" y="10" width="10" height="2" fill="#8a604a"/>
+        <rect x="6" y="12" width="14" height="2" fill="#8a604a"/>
+        <rect x="5" y="13" width="16" height="4" fill="#8a604a"/>
+        <rect x="8" y="17" width="10" height="2" fill="#8a604a"/>
+        <!-- forehead star -->
+        <rect x="12" y="9" width="2" height="5" fill="#efd09c"/>
+        <rect x="11" y="10" width="4" height="3" fill="#efd09c"/>
+        <rect x="12" y="11" width="3" height="1" fill="#fff6eb"/>
+        <!-- brighter blue Siamese eyes, smaller proportions -->
+        <rect x="6" y="14" width="3" height="3" fill="#6fa8c6"/>
+        <rect x="7" y="15" width="1" height="2" fill="#2f3d45"/>
+        <rect x="6" y="14" width="1" height="1" fill="#fffdf7"/>
+        <rect x="17" y="14" width="3" height="3" fill="#6fa8c6"/>
+        <rect x="18" y="15" width="1" height="2" fill="#2f3d45"/>
+        <rect x="17" y="14" width="1" height="1" fill="#fffdf7"/>
+        <!-- blush -->
+        <rect x="3" y="16" width="3" height="2" fill="#e9a9a0"/>
+        <rect x="20" y="16" width="3" height="2" fill="#e9a9a0"/>
+        <!-- cream muzzle, pink nose, smile -->
+        <rect x="11" y="16" width="6" height="3" fill="#fffaf2"/>
+        <rect x="13" y="15" width="2" height="1" fill="#d98f87"/>
+        <rect x="12" y="17" width="1" height="1" fill="#6a4a3b"/>
+        <rect x="13" y="18" width="2" height="1" fill="#6a4a3b"/>
+        <rect x="15" y="17" width="1" height="1" fill="#6a4a3b"/>
+        <!-- collar and little bell -->
+        <rect x="8" y="20" width="12" height="2" fill="#9db9a6"/>
+        <rect x="13" y="21" width="3" height="3" fill="#6a4a3b"/>
+        <rect x="13" y="21" width="2" height="2" fill="#efd09c"/>
+        <!-- floating heart -->
+        <g class="cat-heart">
+          <rect x="24" y="8" width="2" height="2" fill="#e88f8c"/>
+          <rect x="27" y="8" width="2" height="2" fill="#e88f8c"/>
+          <rect x="23" y="10" width="7" height="2" fill="#e88f8c"/>
+          <rect x="24" y="12" width="5" height="2" fill="#e88f8c"/>
+          <rect x="25" y="14" width="3" height="1" fill="#e88f8c"/>
+          <rect x="24" y="8" width="1" height="1" fill="#ffe8e4"/>
+        </g>
+      </g>
+    </g>
+    <!-- little fish toy and yarn ball -->
+    <g transform="translate(786 756)">
+      <rect x="0" y="0" width="24" height="12" fill="#c59372" stroke="#6a4a3b" stroke-width="3"/>
+      <rect x="24" y="-4" width="12" height="20" fill="#c59372" stroke="#6a4a3b" stroke-width="3"/>
+      <rect x="6" y="3" width="4" height="4" fill="#6a4a3b"/>
+    </g>
+    <g transform="translate(586 758)">
+      <rect x="5" y="2" width="22" height="22" fill="#6a4a3b"/>
+      <rect x="8" y="5" width="16" height="16" fill="#f4c4cf"/>
+      <path d="M10 9L20 19M20 9L10 19" stroke="#d88f9f" stroke-width="2"/>
+      <rect x="-4" y="10" width="14" height="4" fill="#d88f9f"/>
+    </g>
+  </g>
+</svg>
